@@ -1,0 +1,95 @@
+name: justice_link_police_2
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.6  # Slightly older but more stable version
+  provider: ^6.1.1        # Good version for state management
+  image_picker: ^1.0.4    # Updated to latest stable
+  flutter_svg: ^2.0.9     # Correct for SVG support
+  shimmer: ^2.0.0         # Good for loading effects
+  permission_handler: ^11.1.0  # Updated for better permission handling
+  supabase_flutter: ^2.12.0  # Good for backend
+  flutter_map: ^8.1.1     # Updated to latest stable
+  latlong2: ^0.9.0        # Required for flutter_map
+  http: ^1.1.0            # Added for network requests
+  intl: ^0.18.1           # Added for internationalization
+  flutter_animate: ^4.1.1+1 # Added for enhanced animations
+  path_provider: ^2.1.5
+  path: ^1.8.3
+  universal_html: ^2.2.4
+  flutter_local_notifications: ^19.3.0
+  google_maps_flutter: ^2.12.3
+  geolocator: ^14.0.1
+  flutter_polyline_points: ^2.1.0
+  flutter_map_cancellable_tile_provider: ^3.1.0
+  hex: ^0.2.0
+  flutter_launcher_icons: ^0.14.4  # Works with image 3.x
+  #tflite_flutter_helper: ^0.3.1
+  tflite_flutter: ^0.9.0          # For mobile
+  nlp: ^0.0.0
+  flutter_staggered_animations: ^1.1.1
+  flip_card: ^0.7.0
+  collection: ^1.19.1
+  flutter_ringtone_player: ^4.0.0+4
+  audioplayers: ^6.5.0
+  device_info_plus: ^12.3.0
+  cached_network_image: ^3.4.1
+  photo_view: ^0.15.0
+  image: ^4.7.2
+  exif: ^3.3.0
+  crypto: ^3.0.7
+  google_ml_kit: ^0.20.0
+  wakelock_plus: ^1.4.0
+  android_alarm_manager_plus: ^5.0.0
+  dio: ^5.9.1
+  timeago: ^3.7.1
+  vibration: ^3.1.5
+  shared_preferences: ^2.5.4
+  flutter_background_service: ^5.1.0
+  flutter_background_service_android: ^6.3.1
+  workmanager: ^0.9.0+3
+  url_launcher: ^6.3.2
+  app_links: ^6.2.0  # Change from ^7.0.0 to ^6.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^5.0.0
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/models/crime_classifier.tflite
+    - assets/vectorizer/vocab.json
+    - assets/sounds/emergency_alarm.mp3
+
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto_Condensed-Black.ttf
+          weight: 400
+        - asset: assets/fonts/Roboto_Condensed-BoldItalic.ttf
+          weight: 700
+        - asset: assets/fonts/Roboto_Condensed-Bold.ttf
+          style: italic
+
+
